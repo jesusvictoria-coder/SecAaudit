@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard - SecAudit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+
+<div class="sidebar">
+    <h2>SecAudit</h2>
+    <ul>
+        <li>Dashboard</li>
+        <li>Usuarios</li>
+        <li>Datos</li>
+        <li>Seguridad</li>
+        <li>Logs</li>
+    </ul>
+</div>
+
+<div class="main">
+    <h1>Panel de Seguridad</h1>
+
+    <div class="cards">
+        <div class="card red">Riesgo Crítico: 5</div>
+        <div class="card orange">Riesgo Medio: 10</div>
+        <div class="card green">Riesgo Bajo: 20</div>
+    </div>
+
+    <h2>Datos Protegidos</h2>
+    <table>
+        <tr>
+            <th>Usuario</th>
+            <th>Dato</th>
+            <th>Estado</th>
+        </tr>
+        <tr>
+            <td>admin</td>
+            <td>********</td>
+            <td>Encriptado</td>
+        </tr>
+    </table>
+
+    <h2>Logs de Acceso</h2>
+    <div class="logs">
+        <p>Usuario admin accedió - 192.168.1.10</p>
+        <p>Intento fallido - 192.168.1.50</p>
+    </div>
+
+</div>
+
+</body>
+</html>
